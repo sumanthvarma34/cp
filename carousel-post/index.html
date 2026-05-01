@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budding Mariners – Carousel Post Creator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="brand">
+                <img src="images/anchor_icon.png" alt="Budding Mariners" class="brand-logo">
+                <div>
+                    <h1 class="brand-name">Budding Mariners</h1>
+                    <p class="brand-tagline">Carousel Post Creator</p>
+                </div>
+            </div>
+            <div class="slide-counter">
+                <span id="currentSlideNum">1</span> / <span id="totalSlides">6</span>
+            </div>
+        </header>
+
+        <!-- Carousel Viewer -->
+        <main class="carousel-viewer">
+            <button class="nav-btn nav-prev" id="prevBtn" onclick="prevSlide()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+
+            <div class="carousel-frame" id="carouselFrame">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Slide 1: Hook -->
+                    <div class="slide slide-hook" id="slide-1">
+                        <div class="slide-bg-overlay"></div>
+                        <img src="images/maritime_hero.png" alt="" class="slide-bg-image">
+                        <div class="slide-content hook-content">
+                            <div class="hook-badge">
+                                <span class="badge-icon">⚓</span>
+                                <span>BUDDING MARINERS</span>
+                            </div>
+                            <div class="hook-number">4</div>
+                            <h2 class="hook-title">TOP Colleges<br>to Pursue<br><span class="highlight">BSc. in Nautical<br>Science</span></h2>
+                            <div class="hook-surprise">
+                                <div class="surprise-line"></div>
+                                <p>You will be surprised<br>at the last one! 👇</p>
+                            </div>
+                            <div class="swipe-indicator">
+                                <span>Swipe →</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: IMU, Navi Mumbai -->
+                    <div class="slide slide-college" id="slide-2">
+                        <div class="slide-bg-overlay college-overlay"></div>
+                        <img src="images/imu_campus.png" alt="" class="slide-bg-image">
+                        <div class="slide-content college-content">
+                            <div class="college-rank-badge">
+                                <span class="rank-number">01</span>
+                            </div>
+                            <div class="college-info">
+                                <div class="college-tag">GOVERNMENT UNIVERSITY</div>
+                                <h2 class="college-name">Indian Maritime<br>University</h2>
+                                <div class="college-location">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    <span>Navi Mumbai, Maharashtra</span>
+                                </div>
+                                <div class="college-highlights">
+                                    <div class="highlight-pill">🏛️ Govt. Funded</div>
+                                    <div class="highlight-pill">⭐ DG Shipping Approved</div>
+                                    <div class="highlight-pill">🎓 NAAC A+</div>
+                                </div>
+                            </div>
+                            <div class="college-bottom">
+                                <img src="images/anchor_icon.png" alt="" class="slide-brand-icon">
+                                <span class="slide-brand-text">@buddingmariners</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Ganpat, Mehsana -->
+                    <div class="slide slide-college slide-alt" id="slide-3">
+                        <div class="slide-bg-overlay college-overlay-alt"></div>
+                        <img src="images/ship_wheel.png" alt="" class="slide-bg-image">
+                        <div class="slide-content college-content">
+                            <div class="college-rank-badge rank-alt">
+                                <span class="rank-number">02</span>
+                            </div>
+                            <div class="college-info">
+                                <div class="college-tag tag-alt">PRIVATE UNIVERSITY</div>
+                                <h2 class="college-name">Ganpat<br>University</h2>
+                                <div class="college-location">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    <span>Mehsana, Gujarat</span>
+                                </div>
+                                <div class="college-highlights">
+                                    <div class="highlight-pill pill-alt">🚢 Maritime Academy</div>
+                                    <div class="highlight-pill pill-alt">⭐ DG Shipping Approved</div>
+                                    <div class="highlight-pill pill-alt">📚 NAAC Accredited</div>
+                                </div>
+                            </div>
+                            <div class="college-bottom">
+                                <img src="images/anchor_icon.png" alt="" class="slide-brand-icon">
+                                <span class="slide-brand-text">@buddingmariners</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4: Tolani, Pune -->
+                    <div class="slide slide-college" id="slide-4">
+                        <div class="slide-bg-overlay college-overlay"></div>
+                        <img src="images/ocean_compass.png" alt="" class="slide-bg-image">
+                        <div class="slide-content college-content">
+                            <div class="college-rank-badge">
+                                <span class="rank-number">03</span>
+                            </div>
+                            <div class="college-info">
+                                <div class="college-tag">PRIVATE INSTITUTE</div>
+                                <h2 class="college-name">Tolani Maritime<br>Institute</h2>
+                                <div class="college-location">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    <span>Pune, Maharashtra</span>
+                                </div>
+                                <div class="college-highlights">
+                                    <div class="highlight-pill">🏆 Est. 2001</div>
+                                    <div class="highlight-pill">⭐ DG Shipping Approved</div>
+                                    <div class="highlight-pill">🌊 100% Placement</div>
+                                </div>
+                            </div>
+                            <div class="college-bottom">
+                                <img src="images/anchor_icon.png" alt="" class="slide-brand-icon">
+                                <span class="slide-brand-text">@buddingmariners</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5: MANET, Pune (The Surprise!) -->
+                    <div class="slide slide-surprise" id="slide-5">
+                        <div class="slide-bg-overlay surprise-overlay"></div>
+                        <img src="images/maritime_hero.png" alt="" class="slide-bg-image">
+                        <div class="slide-content college-content">
+                            <div class="surprise-badge-top">
+                                <span>🎉 THE SURPRISE ONE!</span>
+                            </div>
+                            <div class="college-rank-badge rank-surprise">
+                                <span class="rank-number">04</span>
+                            </div>
+                            <div class="college-info">
+                                <div class="college-tag tag-surprise">DEEMED UNIVERSITY</div>
+                                <h2 class="college-name name-surprise">Maharashtra Academy<br>of Naval Education<br>& Training</h2>
+                                <div class="college-name-short">(MANET)</div>
+                                <div class="college-location">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    <span>Pune, Maharashtra</span>
+                                </div>
+                                <div class="college-highlights">
+                                    <div class="highlight-pill pill-surprise">🌟 Hidden Gem</div>
+                                    <div class="highlight-pill pill-surprise">⭐ DG Shipping Approved</div>
+                                    <div class="highlight-pill pill-surprise">⚓ Naval Training</div>
+                                </div>
+                            </div>
+                            <div class="college-bottom">
+                                <img src="images/anchor_icon.png" alt="" class="slide-brand-icon">
+                                <span class="slide-brand-text">@buddingmariners</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 6: CTA -->
+                    <div class="slide slide-cta" id="slide-6">
+                        <div class="slide-bg-overlay cta-overlay"></div>
+                        <img src="images/ocean_compass.png" alt="" class="slide-bg-image">
+                        <div class="slide-content cta-content">
+                            <div class="cta-top-badge">
+                                <img src="images/anchor_icon.png" alt="" class="cta-logo">
+                                <span>BUDDING MARINERS</span>
+                            </div>
+                            <h2 class="cta-question">Want to know if<br>you are <span class="cta-highlight">eligible?</span></h2>
+                            <div class="cta-divider"></div>
+                            <div class="cta-actions">
+                                <div class="cta-action">
+                                    <div class="cta-action-icon">👆</div>
+                                    <p>Follow <strong>@buddingmariners</strong></p>
+                                </div>
+                                <div class="cta-action">
+                                    <div class="cta-action-icon">💬</div>
+                                    <p>Comment <strong class="cta-keyword">MARINE</strong></p>
+                                </div>
+                            </div>
+                            <div class="cta-bottom-text">
+                                <p>to know more! ⚓</p>
+                            </div>
+                            <div class="cta-social-row">
+                                <span>📱 Save this post</span>
+                                <span>🔄 Share with friends</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dots -->
+                <div class="carousel-dots" id="carouselDots">
+                    <button class="dot active" onclick="goToSlide(0)"></button>
+                    <button class="dot" onclick="goToSlide(1)"></button>
+                    <button class="dot" onclick="goToSlide(2)"></button>
+                    <button class="dot" onclick="goToSlide(3)"></button>
+                    <button class="dot" onclick="goToSlide(4)"></button>
+                    <button class="dot" onclick="goToSlide(5)"></button>
+                </div>
+            </div>
+
+            <button class="nav-btn nav-next" id="nextBtn" onclick="nextSlide()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+        </main>
+
+        <!-- Slide Thumbnails -->
+        <div class="thumbnails-strip">
+            <div class="thumbnail active" onclick="goToSlide(0)">
+                <span class="thumb-label">Hook</span>
+            </div>
+            <div class="thumbnail" onclick="goToSlide(1)">
+                <span class="thumb-label">IMU</span>
+            </div>
+            <div class="thumbnail" onclick="goToSlide(2)">
+                <span class="thumb-label">Ganpat</span>
+            </div>
+            <div class="thumbnail" onclick="goToSlide(3)">
+                <span class="thumb-label">Tolani</span>
+            </div>
+            <div class="thumbnail" onclick="goToSlide(4)">
+                <span class="thumb-label">MANET</span>
+            </div>
+            <div class="thumbnail" onclick="goToSlide(5)">
+                <span class="thumb-label">CTA</span>
+            </div>
+        </div>
+
+        <!-- Keyboard hint -->
+        <p class="keyboard-hint">Use ← → arrow keys or click buttons to navigate</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
